@@ -1,18 +1,9 @@
-# Bio Lab
+﻿# Stonebrooke Institute for Life Sciences
 
-**Independent computational biology research organization.**
+Independent computational biology institute - we find biological states and mechanisms, design the models and datasets that make them usable, and test both against independent patient cohorts.
 
-We investigate protein dysfunction, disease progression, synthetic biological data, and biological discovery with reproducible computational methods — pre-registered questions, public data, audited results, and open preprints.
+- Website: https://stonebrookeinstitute.org/
+- Publications: https://stonebrookeinstitute.org/preprints/
+- Benchmarks & audits: https://stonebrookeinstitute.org/benchmarks/
 
-## Research
-
-- **Protein dysfunction & disease states** — Ewing sarcoma fusion oncoprotein biology, medulloblastoma, gastric, lung, lymphoma and other disease portfolios
-- **Structural biochemistry** — variant-to-structure interpretation (lysosomal enzymes ARSA/GALNS/GUSB), AlphaFold-vs-experimental discordance, synthetic cryo-EM ground-truth data (SD-004)
-- **Synthetic data** — generators with known ground truth, validated by held-out recovery through frozen pipelines
-- **Verification** — cohort-recycling, score-identity, and transport audits of published signatures
-
-## Preprints & site
-
-🌐 **https://bio-lab-research.github.io/** — preprints with source and data
-
-Analysis code for published work lives in a private laboratory repository; each public preprint folder carries its manuscript source, results data, and provenance.
+Our work spans protein and structure, virtual-cell modelling, cancer and disease states, data provenance, and tumour immunology. We publish what fails as carefully as what works, and every claim carries its design, its audit and its limits.
